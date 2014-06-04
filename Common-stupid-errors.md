@@ -1,5 +1,3 @@
-Property named type on schema
-
-Old unique id on schema
-
-Controllers on view
+1. Property named "type" on mongoose schema.
+2. Old unique property on mongoose schema.
+3. Controllers on angular views.
