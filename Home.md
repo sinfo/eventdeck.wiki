@@ -1,1 +1,1 @@
-Welcome to the the-tool wiki!
+Welcome to The Tool! Wiki.
