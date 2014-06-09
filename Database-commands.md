@@ -5,7 +5,7 @@ mongo sinfo
 
 Mark notification as unread to user:
 ```
-db.notifications.update({}, {$push: {unread: "<userID>"}},{multi: true});
+db.notifications.update({}, {$push: {unread: "<userID>"}}, {multi: true});
 ```
 
 Set all suggested speakers as selected
