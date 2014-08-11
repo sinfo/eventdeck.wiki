@@ -1,1 +1,1 @@
-# Welcome to The Tool! Wiki.
+# Welcome to the EventDeck Wiki!
