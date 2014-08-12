@@ -1,3 +1,7 @@
+Git:
+ - http://nodeschool.io/#git-it
+ - https://stackoverflow.com/questions/315911/git-for-beginners-the-definitive-practical-guide
+
 Node: 
  - http://nodeschool.io/#learn-you-node
 
