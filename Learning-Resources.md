@@ -12,3 +12,10 @@ Hapi:
 Angular:
  - https://docs.angularjs.org/api
  - https://www.youtube.com/watch?v=tnXO-i7944M
+
+MongoDB & Mongoose:
+ - http://mongoosejs.com/docs/index.html
+ - http://try.mongodb.org/
+
+Misc:
+ - Async: http://nodeschool.io/#asyncyou
