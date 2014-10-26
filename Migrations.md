@@ -9,3 +9,5 @@
 # Comments
  - Rename markdown to text
 ```db.comments.update( { }, { $rename: { 'markdown': 'text' } }, { multi: true } )```
+ - Remove html
+```db.comments.update( { }, { $unset: { 'html': '' } }, { multi: true } )```
