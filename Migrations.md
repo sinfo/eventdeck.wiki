@@ -19,7 +19,6 @@ use deck
 db.dropDatabase();
 use sinfo
 db.copyDatabase('sinfo', 'deck');
-db.dropDatabase();
 use deck
 db.members.update( {}, { $rename: { 'mails.sinfo': 'mails.main', 'mails.msn':'mails.microsoft', 'mails.ist': 'mails.institutional' } }, { multi: true } )
 db.members.update( {}, { $rename: { 'facebook': 'badjoras' } }, { multi: true } )
