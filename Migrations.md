@@ -1,19 +1,7 @@
-# Members
- - Change emails: 
-```db.members.update( {}, { $rename: { 'mails.sinfo': 'mails.main', 'mails.msn':'mails.microsoft', 'mails.ist': 'mails.institutional' } }, { multi: true } )```
- - Change facebook stuff: 
-    - ```db.members.update( {}, { $rename: { 'facebook': 'badjoras' } }, { multi: true } )```;
-    - ```db.members.update( {}, { $rename: { 'badjoras': 'facebook.username', 'facebookId':'facebook.id' } }, { multi: true } )```
+# Direct mongo commands
 
+Type `mongo` on your terminal and then paste the following commands
 
-# Comments
- - Rename markdown to text
-```db.comments.update( { }, { $rename: { 'markdown': 'text' } }, { multi: true } )```
- - Remove html
-```db.comments.update( { }, { $unset: { 'html': '' } }, { multi: true } )```
-
-
-# Copy/Paste
 ```
 use deck
 db.dropDatabase();
@@ -32,3 +20,10 @@ db.topics.update( { kind: 'Idea' }, { $set: { kind: 'idea' } }, { multi: true } 
 db.topics.update( { kind: 'To do' }, { $set: { kind: 'todo' } }, { multi: true } )
 
 ```
+
+# Subscriptions migration script
+
+Download the file
+https://gist.github.com/xicombd/1b4a52a047d8a6ca8be5
+
+Run it by typing `NODE_PATH=. node migrations/subscriptions.js | bunyan` on your terminal
